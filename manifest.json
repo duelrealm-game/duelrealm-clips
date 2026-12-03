@@ -1,0 +1,67 @@
+{
+ "clips": [
+  {
+   "code": 97165977,
+   "kind": "summon",
+   "file": "night_panther_summon.mp4",
+   "ms": 4166,
+   "sha256": "d4c2e23a5a0929dff1fd23bb2d0bf51c6b85bba007d0319687a159e5513849ae"
+  },
+  {
+   "code": 97165977,
+   "kind": "attack",
+   "file": "night_panther_attack.mp4",
+   "ms": 4041,
+   "sha256": "03661d3bd12577c7ce27a882d51eb7d761dc334fcd89861021fd6bafaf751b8e"
+  },
+  {
+   "code": 88753594,
+   "kind": "summon",
+   "file": "fang_dancer_summon.mp4",
+   "ms": 4166,
+   "sha256": "69d9e49e71620f0c13e30d5db68f9637ccbb5e7c8daabdabe1ce0b65643fd6ca"
+  },
+  {
+   "code": 88753594,
+   "kind": "attack",
+   "file": "fang_dancer_attack.mp4",
+   "ms": 4041,
+   "sha256": "85785e982ec624f5fc2a8392509680eca55d6105f9e8121f7892ea5cd014de6d"
+  },
+  {
+   "code": 51777272,
+   "kind": "summon",
+   "file": "lynx_dancer_summon.mp4",
+   "ms": 4166,
+   "sha256": "96030ad3bc38abcec4d37cd56efcd6bd4fe1fdde803b0734cfe945472bf16d38"
+  },
+  {
+   "code": 24550676,
+   "kind": "summon",
+   "file": "leo_dancer_summon.mp4",
+   "ms": 4006,
+   "sha256": "3c280e3b8962bb3548713eec13d7069f9e47018f239ecef913dcd2f62ac1f858"
+  },
+  {
+   "code": 24550676,
+   "kind": "attack",
+   "file": "leo_dancer_attack.mp4",
+   "ms": 3458,
+   "sha256": "b834ff8d8a783c3d43d66b77b98356f63af33f524c8d62056506d506812902a2"
+  },
+  {
+   "code": 54701958,
+   "kind": "summon",
+   "file": "liger_dancer_summon.mp4",
+   "ms": 4002,
+   "sha256": "1f5bb18960a7164784f9d50f1599c64a59d420eb8aaee13bc8bb8759b509a37b"
+  },
+  {
+   "code": 54701958,
+   "kind": "attack",
+   "file": "liger_dancer_attack.mp4",
+   "ms": 3458,
+   "sha256": "dbf8cb4a31b6b5407e352040be9cd02921bf75b5209471413c0c2aebe4d267d7"
+  }
+ ]
+}
